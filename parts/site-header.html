@@ -1,0 +1,40 @@
+<!-- wp:group {"className":"amin-site-header","style":{"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}},"border":{"bottom":{"color":"var:preset|color|border","width":"1px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group amin-site-header" style="border-bottom-color:var(--wp--preset--color--border);border-bottom-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+    <!-- wp:columns {"verticalAlignment":"center","className":"amin-header-row"} -->
+    <div class="wp-block-columns are-vertically-aligned-center amin-header-row">
+
+        <!-- wp:column {"verticalAlignment":"center","width":"20%","className":"amin-header-brand-col"} -->
+        <div class="wp-block-column is-vertically-aligned-center amin-header-brand-col" style="flex-basis:20%">
+            <!-- wp:paragraph {"className":"amin-brand-text"} -->
+            <p class="amin-brand-text">ARVAND</p>
+            <!-- /wp:paragraph -->
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column {"verticalAlignment":"center","width":"55%","className":"amin-header-nav-col"} -->
+        <div class="wp-block-column is-vertically-aligned-center amin-header-nav-col" style="flex-basis:55%">
+            <!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","justifyContent":"center"}} /-->
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column {"verticalAlignment":"center","width":"25%","className":"amin-header-actions-col"} -->
+        <div class="wp-block-column is-vertically-aligned-center amin-header-actions-col" style="flex-basis:25%">
+            <!-- wp:group {"className":"amin-header-actions desktop-only","layout":{"type":"flex","justifyContent":"right","flexWrap":"nowrap"}} -->
+            <div class="wp-block-group amin-header-actions desktop-only">
+                <!-- wp:woocommerce/customer-account /-->
+                <!-- wp:woocommerce/mini-cart /-->
+            </div>
+            <!-- /wp:group -->
+
+            <!-- wp:group {"className":"amin-header-mobile-toggle","layout":{"type":"flex","justifyContent":"right"}} -->
+            <div class="wp-block-group amin-header-mobile-toggle">
+                <!-- wp:navigation {"overlayMenu":"always","layout":{"type":"flex","justifyContent":"right"}} /-->
+            </div>
+            <!-- /wp:group -->
+        </div>
+        <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+</div>
+<!-- /wp:group -->

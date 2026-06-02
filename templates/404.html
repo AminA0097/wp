@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - صفحه مورد نظر یافت نشد</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9eef3 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1a2a3a, #2c3e50);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #0077b6;
+        }
+
+        /* Main 404 Section */
+        .main-404 {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 1.5rem;
+        }
+
+        .error-card {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(12px);
+            border-radius: 2rem;
+            padding: 3rem 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        /* 404 Number */
+        .error-code {
+            font-size: 8rem;
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(125deg, #1e2b36, #2c5368, #1a4a62);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -4px;
+            margin-bottom: 0.5rem;
+        }
+
+        .error-icon {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            color: #1a3a47;
+            margin: 0.5rem 0 0.75rem;
+        }
+
+        .description {
+            color: #5a6e7c;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        /* Search Box */
+        .search-container {
+            margin: 1.5rem 0;
+        }
+
+        .search-box {
+            display: flex;
+            background: white;
+            border-radius: 60px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 0.85rem 1.5rem;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            background: transparent;
+        }
+
+        .search-box button {
+            background: #1a4a62;
+            border: none;
+            padding: 0 1.8rem;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .search-box button:hover {
+            background: #0f384c;
+        }
+
+        /* Action Buttons */
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 0.7rem 1.5rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: #1a4a62;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0f384c;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1a4a62;
+            border: 1px solid #cbd5e1;
+        }
+
+        .btn-secondary:hover {
+            border-color: #1a4a62;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .site-footer {
+            background: white;
+            border-top: 1px solid #e2e8f0;
+            padding: 1.5rem 2rem;
+            text-align: center;
+            color: #6c7a89;
+            font-size: 0.85rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 550px) {
+            .error-code { font-size: 5rem; }
+            .error-card { padding: 2rem 1.5rem; }
+            h1 { font-size: 1.3rem; }
+            .site-header { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <a href="/" class="logo">✨ وبسایت شما</a>
+    <div class="nav-links">
+        <a href="/">خانه</a>
+        <a href="/blog">بلاگ</a>
+        <a href="/about">درباره ما</a>
+        <a href="/contact">تماس</a>
+    </div>
+</header>
+
+<main class="main-404">
+    <div class="error-card">
+        <div class="error-icon">🔍</div>
+        <div class="error-code">404</div>
+        <h1>صفحه‌ای که دنبالش بودی پیدا نشد!</h1>
+        <p class="description">
+            متأسفیم، صفحه مورد نظر شما حذف شده، نامش تغییر کرده یا موقتاً در دسترس نیست.
+        </p>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="جستجو در سایت...">
+                <button id="searchBtn">جستجو</button>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="/" class="btn-primary">🏠 بازگشت به خانه</a>
+            <a href="/contact" class="btn-secondary">📞 تماس با پشتیبانی</a>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 تمامی حقوق محفوظ است | طراحی مدرن و مینیمال</p>
+</footer>
+
+<script>
+    // Simple search functionality
+    document.getElementById('searchBtn').addEventListener('click', function() {
+        var query = document.getElementById('searchInput').value.trim();
+        if (query) {
+            window.location.href = '/?s=' + encodeURIComponent(query);
+        } else {
+            alert('لطفاً عبارت جستجو را وارد کنید.');
+        }
+    });
+
+    document.getElementById('searchInput').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            var query = this.value.trim();
+            if (query) {
+                window.location.href = '/?s=' + encodeURIComponent(query);
+            } else {
+                alert('لطفاً عبارت جستجو را وارد کنید.');
+            }
+        }
+    });
+</script>
+
+</body>
+</html>

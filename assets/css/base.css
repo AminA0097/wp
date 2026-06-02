@@ -1,0 +1,29 @@
+:root {
+    --amin-radius-sm: 8px;
+    --amin-radius-md: 12px;
+    --amin-radius-lg: 18px;
+    --amin-shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+    --amin-shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}

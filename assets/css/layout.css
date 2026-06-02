@@ -1,0 +1,77 @@
+.amin-shop-archive-product,
+.amin-shop-single-product,
+.amin-shop-cart-page,
+.amin-shop-checkout-page,
+.amin-shop-account-page {
+    padding-top: 24px;
+    padding-bottom: 90px;
+}
+
+.amin-header-row {
+    gap: 24px;
+}
+
+.amin-header-actions {
+    gap: 12px;
+}
+
+.amin-header-mobile-toggle {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .amin-site-footer {
+        display: none;
+    }
+
+    .amin-site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: #fff;
+    }
+
+    .amin-header-row {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .amin-header-brand-col {
+        flex-basis: auto !important;
+    }
+
+    .amin-header-nav-col {
+        display: none;
+    }
+
+    .amin-header-actions-col {
+        flex-basis: auto !important;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .amin-header-mobile-toggle {
+        display: flex !important;
+    }
+
+    .amin-site-header .wp-block-navigation__responsive-container-open {
+        padding: 0;
+        background: transparent;
+        border: 0;
+    }
+
+    .amin-site-header .wp-block-navigation__responsive-container-open svg {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media (min-width: 768px) {
+    .amin-header-mobile-toggle {
+        display: none !important;
+    }
+}

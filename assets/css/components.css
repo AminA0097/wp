@@ -1,0 +1,603 @@
+/*.amin-announcement-bar p {*/
+/*    margin: 0;*/
+/*}*/
+
+/*.amin-brand-text {*/
+/*    margin: 0;*/
+/*    font-size: 1.2rem;*/
+/*    font-weight: 800;*/
+/*    letter-spacing: 0.24em;*/
+/*    text-transform: uppercase;*/
+/*    color: #111827;*/
+/*}*/
+
+/*.amin-site-header {*/
+/*    background: #fff;*/
+/*    backdrop-filter: blur(10px);*/
+/*}*/
+
+/*.amin-site-header .wc-block-mini-cart,*/
+/*.amin-site-header .wc-block-customer-account {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*}*/
+
+/*.amin-site-footer-copy {*/
+/*    margin: 0;*/
+/*    color: #475569;*/
+/*}*/
+
+/*.amin-mobile-bottom-bar {*/
+/*    display: none;*/
+/*}*/
+
+/*@media (max-width: 767px) {*/
+/*    .amin-announcement-bar {*/
+/*        position: relative;*/
+/*        z-index: 41;*/
+/*    }*/
+
+/*    .amin-site-header {*/
+/*        position: sticky;*/
+/*        top: 0;*/
+/*        z-index: 100;*/
+/*        padding-top: 14px !important;*/
+/*        padding-bottom: 14px !important;*/
+/*        background: rgba(255, 255, 255, 0.96);*/
+/*        backdrop-filter: blur(10px);*/
+/*        -webkit-backdrop-filter: blur(10px);*/
+/*        border-bottom: 1px solid rgba(229, 231, 235, 0.9);*/
+/*    }*/
+
+/*    .amin-brand-text {*/
+/*        font-size: 1rem;*/
+/*        letter-spacing: 0.18em;*/
+/*    }*/
+
+/*    .amin-mobile-bottom-bar {*/
+/*        position: fixed;*/
+/*        right: 0;*/
+/*        bottom: 0;*/
+/*        left: 0;*/
+/*        z-index: 999;*/
+/*        display: flex;*/
+/*        align-items: center;*/
+/*        justify-content: space-around;*/
+/*        background: #fff;*/
+/*        border-top: 1px solid #e5e7eb;*/
+/*        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);*/
+/*        padding: 10px 8px calc(10px + env(safe-area-inset-bottom));*/
+/*    }*/
+
+/*    .amin-mobile-bottom-item {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*        justify-content: center;*/
+/*        gap: 6px;*/
+/*        text-decoration: none;*/
+/*        color: #374151;*/
+/*        font-size: 11px;*/
+/*        font-weight: 600;*/
+/*        min-width: 58px;*/
+/*    }*/
+
+/*    .amin-mobile-bottom-item i {*/
+/*        font-size: 18px;*/
+/*        color: #111827;*/
+/*    }*/
+
+/*    !* دکمه همبرگری *!*/
+/*    .amin-site-header .wp-block-navigation__responsive-container-open {*/
+/*        display: inline-flex !important;*/
+/*        align-items: center;*/
+/*        justify-content: center;*/
+/*        width: 42px;*/
+/*        height: 42px;*/
+/*        padding: 0;*/
+/*        border: 1px solid #e5e7eb;*/
+/*        border-radius: 10px;*/
+/*        background: #fff;*/
+/*        color: #111827;*/
+/*        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);*/
+/*    }*/
+
+/*    !* حالت پایه کانتینر *!*/
+/*    .wp-block-navigation__responsive-container {*/
+/*        pointer-events: none;*/
+/*    }*/
+
+/*    !* وقتی منو باز میشه: overlay کل صفحه *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open {*/
+/*        position: fixed !important;*/
+/*        inset: 0 !important;*/
+/*        width: 100vw !important;*/
+/*        height: 100vh !important;*/
+/*        z-index: 10000 !important;*/
+/*        display: flex !important;*/
+/*        align-items: flex-start;*/
+/*        justify-content: stretch;*/
+/*        background: rgba(15, 23, 42, 0.35) !important;*/
+/*        padding: 0 !important;*/
+/*        overflow: hidden !important;*/
+/*        pointer-events: auto;*/
+/*    }*/
+
+/*    !* پنل منو از بالا و full width *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation__responsive-container-content {*/
+/*        width: 100%;*/
+/*        max-width: 100%;*/
+/*        max-height: 100vh;*/
+/*        overflow-y: auto;*/
+/*        -webkit-overflow-scrolling: touch;*/
+/*        background: #ffffff;*/
+/*        border-radius: 0;*/
+/*        border: 0;*/
+/*        border-bottom: 1px solid #e5e7eb;*/
+/*        padding: 14px 16px 18px;*/
+/*        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.10);*/
+/*        animation: aminTopMenuSlideDown 180ms ease-out;*/
+/*    }*/
+
+/*    @keyframes aminTopMenuSlideDown {*/
+/*        from {*/
+/*            opacity: 0;*/
+/*            transform: translateY(-10px);*/
+/*        }*/
+/*        to {*/
+/*            opacity: 1;*/
+/*            transform: translateY(0);*/
+/*        }*/
+/*    }*/
+
+/*    !* دکمه بستن *!*/
+/*    .wp-block-navigation__responsive-container-close {*/
+/*        width: 40px !important;*/
+/*        height: 40px !important;*/
+/*        border-radius: 10px;*/
+/*        display: inline-flex !important;*/
+/*        align-items: center;*/
+/*        justify-content: center;*/
+/*        border: 1px solid #e5e7eb !important;*/
+/*        background: #fff !important;*/
+/*        color: #111827 !important;*/
+/*        box-shadow: none !important;*/
+/*    }*/
+
+/*    !* لیست منو *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation__container {*/
+/*        display: flex !important;*/
+/*        flex-direction: column !important;*/
+/*        align-items: stretch !important;*/
+/*        gap: 0 !important;*/
+/*        margin-top: 14px;*/
+/*        padding: 0;*/
+/*    }*/
+
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation-item {*/
+/*        width: 100%;*/
+/*        margin: 0;*/
+/*        padding: 0;*/
+/*    }*/
+
+/*    !* آیتم‌های منو: ساده و خطی *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation-item__content {*/
+/*        display: flex;*/
+/*        align-items: center;*/
+/*        justify-content: space-between;*/
+/*        width: 100%;*/
+/*        min-height: 48px;*/
+/*        padding: 12px 4px;*/
+/*        border: 0;*/
+/*        border-bottom: 1px solid rgba(15, 23, 42, 0.06);*/
+/*        border-radius: 0;*/
+/*        background: transparent;*/
+/*        color: #0f172a;*/
+/*        text-decoration: none;*/
+/*        font-weight: 700;*/
+/*        font-size: 1rem;*/
+/*        box-shadow: none;*/
+/*    }*/
+
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation-item__content:hover,*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation-item__content:focus-visible {*/
+/*        background: #f8fafc;*/
+/*        color: #111827;*/
+/*        outline: none;*/
+/*    }*/
+
+/*    !* آیتم فعال *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .current-menu-item > .wp-block-navigation-item__content,*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .current_page_item > .wp-block-navigation-item__content {*/
+/*        color: #d97706;*/
+/*        background: #fff7ed;*/
+/*        border-bottom-color: rgba(245, 158, 11, 0.18);*/
+/*    }*/
+
+/*    !* ساب‌منو *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation__submenu-container {*/
+/*        position: static !important;*/
+/*        width: 100%;*/
+/*        min-width: 0;*/
+/*        margin: 0;*/
+/*        padding: 0 0 0 14px;*/
+/*        background: #fff !important;*/
+/*        border: 0 !important;*/
+/*        box-shadow: none !important;*/
+/*    }*/
+
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation__submenu-container*/
+/*    .wp-block-navigation-item__content {*/
+/*        min-height: 42px;*/
+/*        font-size: 0.95rem;*/
+/*        font-weight: 600;*/
+/*        color: #334155;*/
+/*    }*/
+/*}*/
+
+/*!* وقتی منو بازه، اسکرول بدنه قفل شود *!*/
+/*body:has(.wp-block-navigation__responsive-container.is-menu-open) {*/
+/*    overflow: hidden;*/
+/*}*/
+
+/*!* Full-screen mobile menu overlay (WordPress Navigation block) *!*/
+/*@media (max-width: 767px) {*/
+
+/*    !* وقتی منو باز میشه، کانتینر overlay کل صفحه رو بگیره *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open {*/
+/*        position: fixed !important;*/
+/*        inset: 0 !important;              !* top/right/bottom/left = 0 *!*/
+/*        width: 100vw !important;*/
+/*        height: 100vh !important;*/
+/*        z-index: 10000 !important;*/
+/*        background: #ffffff !important;*/
+/*        padding: 18px 18px calc(18px + env(safe-area-inset-bottom)) !important;*/
+/*        overflow: auto !important;*/
+/*        -webkit-overflow-scrolling: touch;*/
+/*    }*/
+
+/*    !* بک‌دراپ تیره لطیف (اختیاری ولی خیلی شیک میشه) *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open::before {*/
+/*        content: "";*/
+/*        position: fixed;*/
+/*        inset: 0;*/
+/*        background: rgba(15, 23, 42, 0.35);*/
+/*        z-index: -1;*/
+/*    }*/
+
+/*    !* محتوای منو روی بک‌دراپ بیاد *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open*/
+/*    .wp-block-navigation__responsive-container-content {*/
+/*        background: #ffffff;*/
+/*        border-radius: 16px;*/
+/*        padding: 18px;*/
+/*        min-height: calc(100vh - 36px);*/
+/*        box-shadow: 0 20px 60px rgba(0,0,0,0.18);*/
+/*    }*/
+
+/*    !* دکمه بستن (X) را بزرگ‌تر و قابل کلیک‌تر کن *!*/
+/*    .wp-block-navigation__responsive-container-close {*/
+/*        width: 44px !important;*/
+/*        height: 44px !important;*/
+/*        border-radius: 999px;*/
+/*        display: inline-flex !important;*/
+/*        align-items: center;*/
+/*        justify-content: center;*/
+/*        border: 1px solid #e5e7eb !important;*/
+/*        background: #fff !important;*/
+/*    }*/
+
+/*    !* آیتم‌های منو: ستونی و بزرگ *!*/
+/*    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {*/
+/*        flex-direction: column !important;*/
+/*        align-items: stretch !important;*/
+/*        gap: 10px !important;*/
+/*        margin-top: 16px;*/
+/*    }*/
+
+/*    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {*/
+/*        display: flex;*/
+/*        padding: 14px 12px;*/
+/*        border-radius: 12px;*/
+/*        background: #f8fafc;*/
+/*        color: #0f172a;*/
+/*        text-decoration: none;*/
+/*        font-weight: 700;*/
+/*    }*/
+
+/*    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content:active {*/
+/*        transform: scale(0.99);*/
+/*    }*/
+/*}*/
+
+/*!* وقتی منو بازه، اسکرول بدنه قفل شود (اگر مرورگر ساپورت کند) *!*/
+/*body:has(.wp-block-navigation__responsive-container.is-menu-open) {*/
+/*    overflow: hidden;*/
+/*}*/
+.amin-announcement-bar p {
+    margin: 0;
+}
+
+.amin-brand-text {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #111827;
+}
+
+.amin-site-header {
+    background: #fff;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.amin-site-header .wc-block-mini-cart,
+.amin-site-header .wc-block-customer-account {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.amin-site-footer-copy {
+    margin: 0;
+    color: #475569;
+}
+
+.amin-mobile-bottom-bar {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .amin-announcement-bar {
+        position: relative;
+        z-index: 41;
+    }
+
+    .amin-site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(229, 231, 235, 0.9);
+    }
+
+    .amin-brand-text {
+        font-size: 1rem;
+        letter-spacing: 0.18em;
+    }
+
+    .amin-mobile-bottom-bar {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 999;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background: #fff;
+        border-top: 1px solid #e5e7eb;
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+        padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
+    }
+
+    .amin-mobile-bottom-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        text-decoration: none;
+        color: #374151;
+        font-size: 11px;
+        font-weight: 600;
+        min-width: 58px;
+    }
+
+    .amin-mobile-bottom-item i {
+        font-size: 18px;
+        color: #111827;
+    }
+
+    /* دکمه همبرگری */
+    .amin-site-header .wp-block-navigation__responsive-container-open {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        background: #fff;
+        color: #111827;
+        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+        transition: all 0.2s ease;
+    }
+
+    .amin-site-header .wp-block-navigation__responsive-container-open:hover,
+    .amin-site-header .wp-block-navigation__responsive-container-open:focus-visible {
+        background: #f8fafc;
+        border-color: #d1d5db;
+        outline: none;
+    }
+
+    /* حالت پایه کانتینر */
+    .wp-block-navigation__responsive-container {
+        pointer-events: none;
+    }
+
+    /* وقتی منو باز میشه: overlay کل صفحه */
+    .wp-block-navigation__responsive-container.is-menu-open {
+        position: fixed !important;
+        inset: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        z-index: 10000 !important;
+        display: flex !important;
+        align-items: flex-start;
+        justify-content: stretch;
+        background: rgba(15, 23, 42, 0.35) !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        pointer-events: auto;
+    }
+
+    /* پنل منو از بالا و تمام عرض */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__responsive-container-content {
+        width: 100%;
+        max-width: 100%;
+        max-height: 100vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        background: #ffffff;
+        border: 0;
+        border-bottom: 1px solid #e5e7eb;
+        border-radius: 0;
+        padding: 14px 16px 18px;
+        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.10);
+        animation: aminTopMenuSlideDown 180ms ease-out;
+    }
+
+    @keyframes aminTopMenuSlideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* دکمه بستن */
+    .wp-block-navigation__responsive-container-close {
+        width: 40px !important;
+        height: 40px !important;
+        border-radius: 10px;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #e5e7eb !important;
+        background: #fff !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        transition: all 0.2s ease;
+    }
+
+    .wp-block-navigation__responsive-container-close:hover,
+    .wp-block-navigation__responsive-container-close:focus-visible {
+        background: #f8fafc !important;
+        border-color: #d1d5db !important;
+        outline: none;
+    }
+
+    /* لیست منو */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+        margin-top: 14px;
+        padding: 0;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation-item {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* آیتم‌های منو: ساده و خطی */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation-item__content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 48px;
+        padding: 12px 4px;
+        border: 0;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+        border-radius: 0;
+        background: transparent;
+        color: #0f172a;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1rem;
+        box-shadow: none;
+        transition: background 0.2s ease, color 0.2s ease, padding 0.2s ease;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation-item__content:hover,
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation-item__content:focus-visible {
+        background: #f8fafc;
+        color: #111827;
+        padding-inline: 8px;
+        outline: none;
+    }
+
+    /* آیتم فعال */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .current-menu-item > .wp-block-navigation-item__content,
+    .wp-block-navigation__responsive-container.is-menu-open
+    .current_page_item > .wp-block-navigation-item__content {
+        color: #d97706;
+        background: #fff7ed;
+        border-bottom-color: rgba(245, 158, 11, 0.18);
+    }
+
+    /* ساب‌منو */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__submenu-container {
+        position: static !important;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0 0 0 14px;
+        background: #fff !important;
+        border: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__submenu-container
+    .wp-block-navigation-item__content {
+        min-height: 42px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: #334155;
+    }
+
+    /* فاصله برای اینکه bottom bar روی محتوا نیفتد */
+    body {
+        padding-bottom: calc(72px + env(safe-area-inset-bottom));
+    }
+}
+
+/* وقتی منو بازه، اسکرول بدنه قفل شود */
+body:has(.wp-block-navigation__responsive-container.is-menu-open) {
+    overflow: hidden;
+}
